@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <img src="./images/profile.png" alt="my profile photo" class="profile-img">
+        <h1>Hello, I'm Sakshi Manjare</h1>
+         <h2>BCA student | Web developer</h2>
+        <p>I am passinate about web development and programming. 
+            I enjoy building practical project and learning new technologies.
+        </p>
+        <div class="home-buttons">
+            <a href="#contact"
+            class="btn">contact me</a>
+        <a href="#about">Explore More</a>
+        </div>
+    </section>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Bachelor of computer application(BCA) student with an interested in web development
+            and programming also in software development.
+             I have a practcal knowledge of HTML, CSS, JavaScript, PHP and MySQL.
+             I enjoy developing projects, solving problems and continuosuly improving my technical skills.
+              my goal is to build a successfull career in It industry
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">PHP</div>
+            <div class="skill">MYSQL</div>
+            <div class="skill"> programming</div>
+            <div class="skill">Java</div>
+            <div class="skill">Python</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+            <div class="project-card">
+            <h3>QuizMaster</h3>
+            <p>An online quiz management system where students can register, attend quizzes,view score and track there results.</p>
+            <p><strong>Technologies:</strong>HTML, CSS, JavaScript, PHP, MYSQL</p>
+        </div>
+
+        <div class="project-card">
+            <h3>JobConnect</h3>
+            <p>A job portal system that connests job seekers with employes. users can register, explore job opportunites and manage job applications</p>
+            <p><strong>Technologies:</strong>HTML, CSS, JavaScript, PHP, MYSQL</p>
+        </div>
+
+        <div class="project">
+            <h3>Personal Portfolio</h3>
+            <p>A personal website showcasing my skills and projects.</p>
+        </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>I'd love to hear from you!</p>
+        <div class="contact-info">
+            <p><strong>Name:</strong>Sakshi Manjare</p>
+            <p><strong>E-mail:</strong>sakshimanjare184@gmail.com</p>
+            <p><strong>Location:</strong>Belagavi</p>
+        </div>
+        <form class="contact-form"action="mailto:sakshimanjare184@gmail.com"
+        method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email"name="E-mail" placeholder="Your Email" required>
+            <textarea name="Message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+<div class="home-buttons">
+    <a href="resume.pdf" download class="btn">Download Resume</a>
+</div>
+    <footer>
+        <p>© 2026 My Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
