@@ -1,16 +1,11 @@
-// 1. Welcome message
 window.addEventListener("load", function () {
     console.log("Welcome to my Portfolio Website!");
 });
-
-// 2. Smooth navigation
 document.querySelectorAll("nav a").forEach(function (link) {
     link.addEventListener("click", function () {
         console.log("Navigation clicked: " + link.textContent);
     });
 });
-
-// 3. Contact form validation
 const contactForm = document.querySelector("form");
 
 contactForm.addEventListener("submit", function (event) {
