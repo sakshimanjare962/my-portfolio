@@ -1,95 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>My Portfolio | Sakshi Manjare</title>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
     <header>
         <h1>My Portfolio</h1>
-
         <nav>
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
+            <button id="themeToggle" type="button">
+                🌙 Dark Mode
+            </button>
         </nav>
     </header>
     <section id="home">
-
-        <img src="./profile.png"
+        <img src="./images/profile.png"
              alt="Sakshi Manjare profile photo"
              class="profile-img">
-
         <h1>Hello, I'm Sakshi Manjare</h1>
-
         <h2>BCA Student | Web Developer</h2>
-
         <p>
             I am passionate about web development and programming.
             I enjoy building practical projects and learning new technologies.
         </p>
-
         <div class="home-buttons">
-
             <a href="#contact" class="btn">Contact Me</a>
-
             <a href="#about" class="btn">Explore More</a>
-
             <a href="resume.pdf" download class="btn">
                 Download Resume
             </a>
-
         </div>
-
     </section>
     <section id="about">
-
         <h2>About Me</h2>
-
         <p>
             I am a Bachelor of Computer Applications (BCA) student
             with an interest in web development, programming and
             software development.
-
             I have practical knowledge of HTML, CSS, JavaScript,
             PHP and MySQL.
-
             I enjoy developing projects, solving problems and
             continuously improving my technical skills.
-
             My goal is to build a successful career in the IT industry.
         </p>
-
     </section>
     <section id="education">
-
-    <h2>My Education</h2>
-
-    <div class="education-container">
-
-        <div class="education-card">
-            <h3>Bachelor of Computer Applications (BCA)</h3>
-            <p>Currently Pursuing</p>
-            <p>Interested in programming and web development.</p>
+        <h2>My Education</h2>
+        <div class="education-container">
+            <div class="education-card">
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <p>Currently Pursuing</p>
+                <p>Interested in programming and web development.</p>
+            </div>
         </div>
-
-    </div>
-
-</section>
+    </section>
     <section id="skills">
-
         <h2>My Skills</h2>
-
         <div class="skills-container">
-
             <div class="skill">HTML</div>
             <div class="skill">CSS</div>
             <div class="skill">JavaScript</div>
@@ -99,125 +76,90 @@
             <div class="skill">R Programming</div>
             <div class="skill">Java</div>
             <div class="skill">Python</div>
-
         </div>
-
     </section>
     <section id="projects">
-
         <h2>My Projects</h2>
-
         <div class="projects-container">
-
             <div class="project-card">
-
                 <h3>QuizMaster</h3>
-
                 <p>
                     An online quiz management system where students
                     can register, attend quizzes, view scores and
                     track their results.
                 </p>
-
                 <p>
                     <strong>Technologies:</strong>
                     HTML, CSS, JavaScript, PHP, MySQL
                 </p>
-
             </div>
-
             <div class="project-card">
-
                 <h3>JobConnect</h3>
-
                 <p>
                     A job portal system that connects job seekers
                     with employers. Users can register, explore
                     job opportunities and manage job applications.
                 </p>
-
                 <p>
                     <strong>Technologies:</strong>
                     HTML, CSS, JavaScript, PHP, MySQL
                 </p>
-
             </div>
-
             <div class="project-card">
-
                 <h3>Personal Portfolio</h3>
-
                 <p>
                     A personal website showcasing my skills,
                     educational background and projects.
                 </p>
-
                 <p>
                     <strong>Technologies:</strong>
                     HTML, CSS, JavaScript
                 </p>
-
             </div>
-
         </div>
-
     </section>
     <section id="contact">
-
         <h2>Contact Me</h2>
-
         <p>I'd love to hear from you!</p>
-
         <div class="contact-info">
-
             <p>
                 <strong>Name:</strong> Sakshi Manjare
             </p>
-
             <p>
                 <strong>Email:</strong>
                 <a href="mailto:sakshimanjare184@gmail.com">
                     sakshimanjare184@gmail.com
                 </a>
             </p>
-
             <p>
                 <strong>Location:</strong> Belagavi
             </p>
-
         </div>
-
         <form class="contact-form"
-      action="https://formspree.io/f/xppravad"
-      method="POST">
-
-    <input type="text"
-           name="name"
-           placeholder="Your Name"
-           required>
-
-    <input type="email"
-           name="email"
-           placeholder="Your Email"
-           required>
-
-    <textarea name="message"
-              placeholder="Your Message"
-              required></textarea>
-
-    <button type="submit">Send Message</button>
-
-</form>
-
+              action="https://formspree.io/f/xppravad"
+              method="POST">
+            <input type="text"
+                   name="name"
+                   placeholder="Your Name"
+                   required>
+            <input type="email"
+                   name="email"
+                   placeholder="Your Email"
+                   required>
+            <textarea name="message"
+                      placeholder="Your Message"
+                      required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
     </section>
     <footer>
-
         <p>
             © 2026 My Portfolio. All Rights Reserved.
         </p>
-
     </footer>
-
+    <button id="backToTop" type="button" aria-label="Back to top">
+        ↑
+    </button>
     <script src="script.js"></script>
 
 </body>
