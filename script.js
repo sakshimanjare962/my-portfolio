@@ -59,9 +59,18 @@ if (contactForm) {
             if (response.ok) {
                 alert("Thank you, " + name + "! Your message has been sent successfully.");
                 contactForm.reset();
+            } 
             } else {
-                alert("Message could not be sent. Please check your Formspree settings.");
-            }
+    const errorData = await response.json().catch(() => ({}));
+
+    alert(
+        "Error " + response.status + ": " +
+        (errorData.detail ||
+         errorData.message ||
+         errorData.errors?.map(e => e.message).join(", ") ||
+         "Unknown Formspree error")
+    );
+}
 
         } catch (error) {
             alert("Network error. Please try again later.");
