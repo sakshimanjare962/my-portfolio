@@ -17,27 +17,54 @@ if (themeButton) {
         }
     });
 }
-const contactForm = document.querySelector("form");
+const contactForm = document.querySelector(".contact-form");
+
 if (contactForm) {
-    contactForm.addEventListener("submit", function (event) {
+    contactForm.addEventListener("submit", async function (event) {
         event.preventDefault();
+
         const name = contactForm.querySelector(
-            'input[type="text"]'
+            'input[name="name"]'
         ).value.trim();
+
         const email = contactForm.querySelector(
-            'input[type="email"]'
+            'input[name="email"]'
         ).value.trim();
+
         const message = contactForm.querySelector(
-            "textarea"
+            'textarea[name="message"]'
         ).value.trim();
+
         const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
         if (name === "" || email === "" || message === "") {
             alert("Please fill in all fields.");
-        } else if (!emailPattern.test(email)) {
+            return;
+        }
+
+        if (!emailPattern.test(email)) {
             alert("Please enter a valid email address.");
-        } else {
-            alert("Thank you, " + name + "! Your message has been received.");
-            contactForm.reset();
+            return;
+        }
+
+        try {
+            const response = await fetch(contactForm.action, {
+                method: "POST",
+                body: new FormData(contactForm),
+                headers: {
+                    "Accept": "application/json"
+                }
+            });
+
+            if (response.ok) {
+                alert("Thank you, " + name + "! Your message has been sent successfully.");
+                contactForm.reset();
+            } else {
+                alert("Message could not be sent. Please check your Formspree settings.");
+            }
+
+        } catch (error) {
+            alert("Network error. Please try again later.");
         }
     });
 }
